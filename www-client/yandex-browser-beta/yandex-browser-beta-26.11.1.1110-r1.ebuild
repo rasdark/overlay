@@ -19,7 +19,7 @@ SRC_URI="
 KEYWORDS="~amd64"
 IUSE="ffmpeg-codecs"
 
-FFMPEG="152"
+FFMPEG="154"
 
 RDEPEND="
     !!www-client/yandex-browser-stable
